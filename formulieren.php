@@ -35,7 +35,7 @@ echo "opdracht 9";
 echo "<br>\n";
 ?>
     <form method="get" action="formulieren.php">
-        naam: <input type="number" name="nummer" title="nummer"><br>
+        nummer: <input type="number" name="nummer" title="nummer"><br>
         <input type="submit" value="Verzenden">
     </form>
 <?php
